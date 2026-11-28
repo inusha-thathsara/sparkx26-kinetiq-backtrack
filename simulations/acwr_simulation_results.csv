@@ -1,0 +1,127 @@
+athlete,day,session_load_au,acute_7d_avg,chronic_28d_avg,acwr,gait_flags_today,decayed_gait_risk,readiness_status
+Athlete A (Controlled Progression),1,325.3,325.3,325.3,1.0,0,0.0,Baseline
+Athlete A (Controlled Progression),2,338.8,332.05,332.05,1.0,0,0.0,Baseline
+Athlete A (Controlled Progression),3,0.0,221.37,221.37,1.0,0,0.0,Baseline
+Athlete A (Controlled Progression),4,354.1,254.55,254.55,1.0,0,0.0,Baseline
+Athlete A (Controlled Progression),5,322.0,268.04,268.04,1.0,0,0.0,Baseline
+Athlete A (Controlled Progression),6,288.0,271.37,271.37,1.0,0,0.0,Baseline
+Athlete A (Controlled Progression),7,0.0,232.6,232.6,1.0,0,0.0,Baseline
+Athlete A (Controlled Progression),8,345.8,235.53,246.75,0.955,0,0.0,Baseline
+Athlete A (Controlled Progression),9,352.0,237.41,258.44,0.919,0,0.0,Baseline
+Athlete A (Controlled Progression),10,0.0,237.41,232.6,1.021,0,0.0,Baseline
+Athlete A (Controlled Progression),11,367.1,239.27,244.83,0.977,0,0.0,Baseline
+Athlete A (Controlled Progression),12,359.0,244.56,254.34,0.962,0,0.0,Baseline
+Athlete A (Controlled Progression),13,302.6,246.64,258.05,0.956,0,0.0,Baseline
+Athlete A (Controlled Progression),14,0.0,246.64,239.62,1.029,0,0.0,Green
+Athlete A (Controlled Progression),15,358.8,248.5,247.57,1.004,0,0.0,Green
+Athlete A (Controlled Progression),16,373.8,251.61,255.46,0.985,0,0.0,Green
+Athlete A (Controlled Progression),17,0.0,251.61,240.43,1.047,0,0.0,Green
+Athlete A (Controlled Progression),18,379.8,253.43,248.17,1.021,0,0.0,Green
+Athlete A (Controlled Progression),19,367.1,254.59,254.43,1.001,0,0.0,Green
+Athlete A (Controlled Progression),20,312.4,255.99,257.33,0.995,0,0.0,Green
+Athlete A (Controlled Progression),21,0.0,255.99,245.08,1.045,0,0.0,Green
+Athlete A (Controlled Progression),22,366.8,257.13,250.61,1.026,0,0.0,Green
+Athlete A (Controlled Progression),23,401.0,261.01,257.15,1.015,0,0.0,Green
+Athlete A (Controlled Progression),24,0.0,261.01,246.43,1.059,0,0.0,Green
+Athlete A (Controlled Progression),25,406.7,264.86,252.84,1.048,0,0.0,Green
+Athlete A (Controlled Progression),26,363.2,264.3,257.09,1.028,0,0.0,Green
+Athlete A (Controlled Progression),27,319.4,265.3,259.4,1.023,0,0.0,Green
+Athlete A (Controlled Progression),28,0.0,265.3,250.13,1.061,0,0.0,Green
+Athlete A (Controlled Progression),29,372.1,266.06,251.8,1.057,0,0.0,Green
+Athlete A (Controlled Progression),30,404.4,266.54,254.15,1.049,1,1.0,Amber
+Athlete A (Controlled Progression),31,0.0,266.54,254.15,1.049,0,0.867,Amber
+Athlete A (Controlled Progression),32,421.5,268.66,256.55,1.047,0,0.751,Green
+Athlete A (Controlled Progression),33,376.0,270.49,258.48,1.046,0,0.651,Green
+Athlete A (Controlled Progression),34,317.5,270.21,259.54,1.041,0,0.565,Green
+Athlete A (Controlled Progression),35,0.0,270.21,259.54,1.041,0,0.49,Green
+Athlete A (Controlled Progression),36,343.5,266.13,259.45,1.026,0,0.424,Green
+Athlete A (Controlled Progression),37,361.8,260.04,259.8,1.001,0,0.368,Green
+Athlete A (Controlled Progression),38,0.0,260.04,259.8,1.001,0,0.319,Green
+Athlete A (Controlled Progression),39,354.1,250.41,259.34,0.966,0,0.276,Green
+Athlete A (Controlled Progression),40,303.1,240.0,257.34,0.933,0,0.24,Green
+Athlete A (Controlled Progression),41,219.2,225.96,254.36,0.888,0,0.208,Green
+Athlete A (Controlled Progression),42,0.0,225.96,254.36,0.888,0,0.18,Green
+Athlete B (Pre-SLUG Volume Spike),1,283.4,283.4,283.4,1.0,0,0.0,Baseline
+Athlete B (Pre-SLUG Volume Spike),2,296.6,290.0,290.0,1.0,0,0.0,Baseline
+Athlete B (Pre-SLUG Volume Spike),3,0.0,193.33,193.33,1.0,0,0.0,Baseline
+Athlete B (Pre-SLUG Volume Spike),4,315.7,223.93,223.93,1.0,0,0.0,Baseline
+Athlete B (Pre-SLUG Volume Spike),5,288.0,236.74,236.74,1.0,0,0.0,Baseline
+Athlete B (Pre-SLUG Volume Spike),6,237.0,236.78,236.78,1.0,0,0.0,Baseline
+Athlete B (Pre-SLUG Volume Spike),7,0.0,202.96,202.96,1.0,0,0.0,Baseline
+Athlete B (Pre-SLUG Volume Spike),8,283.7,203.0,213.05,0.953,0,0.0,Baseline
+Athlete B (Pre-SLUG Volume Spike),9,304.4,204.11,223.2,0.914,0,0.0,Baseline
+Athlete B (Pre-SLUG Volume Spike),10,0.0,204.11,200.88,1.016,0,0.0,Baseline
+Athlete B (Pre-SLUG Volume Spike),11,325.5,205.51,212.21,0.968,0,0.0,Baseline
+Athlete B (Pre-SLUG Volume Spike),12,303.0,207.66,219.78,0.945,0,0.0,Baseline
+Athlete B (Pre-SLUG Volume Spike),13,253.1,209.96,222.34,0.944,0,0.0,Baseline
+Athlete B (Pre-SLUG Volume Spike),14,0.0,209.96,206.46,1.017,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),15,299.3,212.19,212.65,0.998,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),16,321.3,214.6,219.44,0.978,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),17,0.0,214.6,206.53,1.039,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),18,302.8,211.36,211.88,0.998,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),19,303.0,211.36,216.67,0.975,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),20,259.5,212.27,218.81,0.97,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),21,0.0,212.27,208.4,1.019,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),22,294.6,211.6,212.31,0.997,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),23,312.5,210.34,216.67,0.971,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),24,0.0,210.34,207.64,1.013,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),25,301.1,210.1,211.38,0.994,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),26,276.7,206.34,213.89,0.965,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),27,233.2,202.59,214.61,0.944,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),28,0.0,202.59,206.94,0.979,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),29,511.1,233.51,215.08,1.086,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),30,556.9,268.43,224.37,1.196,0,0.0,Green
+Athlete B (Pre-SLUG Volume Spike),31,0.0,268.43,224.37,1.196,1,1.0,Amber
+Athlete B (Pre-SLUG Volume Spike),32,570.7,306.94,233.48,1.315,0,0.867,Amber
+Athlete B (Pre-SLUG Volume Spike),33,525.7,342.51,241.97,1.416,0,0.751,Amber
+Athlete B (Pre-SLUG Volume Spike),34,473.7,376.87,250.42,1.505,2,2.651,Red
+Athlete B (Pre-SLUG Volume Spike),35,0.0,376.87,250.42,1.505,0,2.298,Red
+Athlete B (Pre-SLUG Volume Spike),36,555.3,383.19,260.12,1.473,0,1.992,Red
+Athlete B (Pre-SLUG Volume Spike),37,592.0,388.2,270.39,1.436,2,3.727,Red
+Athlete B (Pre-SLUG Volume Spike),38,0.0,388.2,270.39,1.436,0,3.231,Red
+Athlete B (Pre-SLUG Volume Spike),39,403.9,364.37,273.19,1.334,0,2.801,Amber
+Athlete B (Pre-SLUG Volume Spike),40,198.9,317.69,269.47,1.179,0,2.428,Amber
+Athlete B (Pre-SLUG Volume Spike),41,0.0,250.01,260.44,0.96,0,2.105,Amber
+Athlete B (Pre-SLUG Volume Spike),42,0.0,250.01,260.44,0.96,0,1.825,Amber
+Athlete C (Low-Base Rapid Spike),1,174.8,174.8,174.8,1.0,0,0.0,Baseline
+Athlete C (Low-Base Rapid Spike),2,0.0,87.4,87.4,1.0,0,0.0,Baseline
+Athlete C (Low-Base Rapid Spike),3,192.5,122.43,122.43,1.0,0,0.0,Baseline
+Athlete C (Low-Base Rapid Spike),4,0.0,91.83,91.83,1.0,0,0.0,Baseline
+Athlete C (Low-Base Rapid Spike),5,166.5,106.76,106.76,1.0,0,0.0,Baseline
+Athlete C (Low-Base Rapid Spike),6,0.0,88.97,88.97,1.0,0,0.0,Baseline
+Athlete C (Low-Base Rapid Spike),7,0.0,76.26,76.26,1.0,0,0.0,Baseline
+Athlete C (Low-Base Rapid Spike),8,192.2,78.74,90.75,0.868,0,0.0,Baseline
+Athlete C (Low-Base Rapid Spike),9,0.0,78.74,80.67,0.976,0,0.0,Baseline
+Athlete C (Low-Base Rapid Spike),10,198.6,79.61,92.46,0.861,0,0.0,Baseline
+Athlete C (Low-Base Rapid Spike),11,0.0,79.61,84.05,0.947,0,0.0,Baseline
+Athlete C (Low-Base Rapid Spike),12,181.4,81.74,92.17,0.887,0,0.0,Baseline
+Athlete C (Low-Base Rapid Spike),13,0.0,81.74,85.08,0.961,0,0.0,Baseline
+Athlete C (Low-Base Rapid Spike),14,0.0,81.74,79.0,1.035,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),15,156.3,76.61,84.15,0.91,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),16,0.0,76.61,78.89,0.971,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),17,184.4,74.59,85.1,0.876,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),18,0.0,74.59,80.37,0.928,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),19,157.8,71.21,84.45,0.843,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),20,0.0,71.21,80.22,0.888,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),21,0.0,71.21,76.4,0.932,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),22,202.6,77.83,82.14,0.948,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),23,0.0,77.83,78.57,0.991,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),24,207.1,81.07,83.92,0.966,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),25,0.0,81.07,80.57,1.006,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),26,194.6,86.33,84.95,1.016,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),27,0.0,86.33,81.81,1.055,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),28,0.0,86.33,78.89,1.094,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),29,355.8,108.21,85.35,1.268,0,0.0,Green
+Athlete C (Low-Base Rapid Spike),30,381.8,162.76,98.99,1.644,0,0.0,Red
+Athlete C (Low-Base Rapid Spike),31,0.0,133.17,92.11,1.446,0,0.0,Amber
+Athlete C (Low-Base Rapid Spike),32,398.3,190.07,106.34,1.787,1,1.0,Red
+Athlete C (Low-Base Rapid Spike),33,355.4,213.04,113.08,1.884,0,0.867,Red
+Athlete C (Low-Base Rapid Spike),34,283.7,253.57,123.21,2.058,0,0.751,Red
+Athlete C (Low-Base Rapid Spike),35,0.0,253.57,123.21,2.058,0,0.651,Red
+Athlete C (Low-Base Rapid Spike),36,382.9,257.44,130.03,1.98,2,2.565,Red
+Athlete C (Low-Base Rapid Spike),37,402.0,260.33,144.38,1.803,0,2.223,Red
+Athlete C (Low-Base Rapid Spike),38,0.0,260.33,137.29,1.896,0,1.927,Red
+Athlete C (Low-Base Rapid Spike),39,380.3,257.76,150.87,1.708,0,1.671,Red
+Athlete C (Low-Base Rapid Spike),40,318.4,252.47,155.76,1.621,0,1.448,Red
+Athlete C (Low-Base Rapid Spike),41,0.0,211.94,155.76,1.361,0,1.256,Red
+Athlete C (Low-Base Rapid Spike),42,0.0,211.94,155.76,1.361,0,1.088,Amber

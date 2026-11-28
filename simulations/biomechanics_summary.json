@@ -1,0 +1,23 @@
+{
+  "fresh_sprint_interval": {
+    "touchdown_shin_angle_deg": 4.18,
+    "overstriding_ratio": 0.064,
+    "trunk_lean_deg": 7.8,
+    "stride_cadence_spm": 260.0,
+    "form_score": 96.0,
+    "flags": []
+  },
+  "fatigued_sprint_interval": {
+    "touchdown_shin_angle_deg": 13.97,
+    "overstriding_ratio": 0.198,
+    "trunk_lean_deg": 14.31,
+    "stride_cadence_spm": 240.0,
+    "form_score": 53.0,
+    "flags": [
+      "EXCESSIVE_SHIN_ANGLE_AT_TOUCHDOWN",
+      "OVERSTRIDING_EXTENSION",
+      "TRUNK_LEAN_ASYMMETRY",
+      "CADENCE_DROP_UNDER_FATIGUE"
+    ]
+  }
+}

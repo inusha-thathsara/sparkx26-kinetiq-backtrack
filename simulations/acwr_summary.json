@@ -1,0 +1,26 @@
+{
+  "Athlete A (Controlled Progression)": {
+    "peak_acwr": 1.061,
+    "peak_acwr_day": 28,
+    "days_above_1_5": 0,
+    "red_alert_days": 0,
+    "amber_alert_days": 2,
+    "green_days": 26
+  },
+  "Athlete B (Pre-SLUG Volume Spike)": {
+    "peak_acwr": 1.505,
+    "peak_acwr_day": 34,
+    "days_above_1_5": 2,
+    "red_alert_days": 5,
+    "amber_alert_days": 7,
+    "green_days": 16
+  },
+  "Athlete C (Low-Base Rapid Spike)": {
+    "peak_acwr": 2.058,
+    "peak_acwr_day": 34,
+    "days_above_1_5": 10,
+    "red_alert_days": 11,
+    "amber_alert_days": 2,
+    "green_days": 15
+  }
+}

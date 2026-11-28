@@ -1,0 +1,18 @@
+# Competition reference PDFs (not part of team submission)
+SparkX ’26 delegate booklet.pdf
+Professional Submission 1 guide (1).pdf
+SparkX ’26 - workshop 01 presentation.pdf
+SparkX '26 Round 01 Proposal - KinetiQ (Team BackTrack).pdf
+recipes.json
+
+# Python / OS / IDE artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.env
+
+# Keep local proposal out of remote until ready
+docs/submission_1/
