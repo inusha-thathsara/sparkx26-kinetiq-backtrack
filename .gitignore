@@ -13,6 +13,3 @@ venv/
 .DS_Store
 Thumbs.db
 .env
-
-# Keep local proposal out of remote until ready
-docs/submission_1/
