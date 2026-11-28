@@ -17,3 +17,4 @@ Thumbs.db
 # Local document generation scripts/sources
 docs/submission_1/build_proposal_docx.py
 docs/submission_1/proposal.html
+evidence/primary_interview_guide.md
