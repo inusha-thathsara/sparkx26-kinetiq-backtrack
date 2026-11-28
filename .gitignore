@@ -13,3 +13,7 @@ venv/
 .DS_Store
 Thumbs.db
 .env
+
+# Local document generation scripts/sources
+docs/submission_1/build_proposal_docx.py
+docs/submission_1/proposal.html
